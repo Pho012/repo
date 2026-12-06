@@ -634,3 +634,19 @@ Size: 1552072
 MD5: 442815decc9668a632ccfe0fff4bf1d3
 SHA1: 1b99f88a15e135e34f2fb5f06259e734862c8116
 SHA256: 255cb010a94e3c89d161401f780c4e00d3ad02096b79d9a8aebca7a93ec66a5d
+
+Package: com.pho012.ultrafeatures
+Name: Ultra Features (Rootless)
+Version: 1.1
+Architecture: iphoneos-arm64
+Description: Ozel imlec, dokunma efektleri, FPS/Hz ayarlari, onbellek temizleme.
+Maintainer: Pho012
+Author: Pho012
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 16.7.16)
+Depiction: https://pho012.github.io/repo/depictions/ultrafutures/info.json
+Filename: com.pho012_1.1_iphoneos-arm64.deb
+Size: 59544
+MD5: 356639ac4b6f3df050890fc49a7dfb93
+SHA1: 289db033f64333924aff2f3945d5a0a872bd6a05
+SHA256: f43fc7b8c657624de069024150873828b7d28bfdb24224fda58200a4fb61e025
