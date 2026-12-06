@@ -660,6 +660,7 @@ Maintainer: Pho012
 Author: Pho012
 Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 17.0)
+Depiction: https://pho012.github.io/repo/depictions/ultrafutures/info.json
 Filename: com.pho012_1.2_iphoneos-arm64.deb
 Size: 68424
 MD5: 48876cbd2356a36182ae1d115ce5c450
