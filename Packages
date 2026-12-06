@@ -646,8 +646,8 @@ Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 17.0)
 Icon: https://raw.githubusercontent.com/Pho012/repo/main/IMG_0342.jpeg
 Depiction: https://pho012.github.io/repo/depictions/ultrafutures/index.html
-SileoDepiction: https://pho012.github.io/repo/depictions/ultrafutures/ultrafeatures.json
-Filename: com.pho012_1.1_iphoneos-arm64.deb
+SileoDepiction: https://pho012.github.io/repo/depictions/ultrafutures/ultrafutures.json
+Filename: com.pho012.ultrafutures_1.1_iphoneos-arm64.deb
 Size: 59544
 MD5: 356639ac4b6f3df050890fc49a7dfb93
 SHA1: 289db033f64333924aff2f3945d5a0a872bd6a05
@@ -663,9 +663,9 @@ Author: Pho012
 Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 17.0)
 Icon: https://raw.githubusercontent.com/Pho012/repo/main/IMG_0342.jpeg
-Depiction: https://pho012.github.io/repo/depictions/ultrafutures/ultrafeatures.json
+Depiction: https://pho012.github.io/repo/depictions/ultrafutures/ultrafutures.json
 SileoDepiction: https://pho012.github.io/repo/depictions/ultrafutures/index.html
-Filename: com.pho012_1.2_iphoneos-arm64.deb
+Filename: com.pho012.ultrafeatures_1.2_iphoneos-arm64.deb
 Size: 68424
 MD5: 48876cbd2356a36182ae1d115ce5c450
 SHA1: 8762bcdb040485714a5b6e371ebdc78fbf78e5de
