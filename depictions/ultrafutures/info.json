@@ -9,15 +9,20 @@
           "screenshots": [
             {
               "url": "https://pho012.github.io/repo/depictions/ultrafutures/1.png",
-              "accessibilityText": "Ekran 1"
+              "accessibilityText": "Ultra Futures ekran 1"
             },
             {
               "url": "https://pho012.github.io/repo/depictions/ultrafutures/2.png",
-              "accessibilityText": "Ekran 2"
+              "accessibilityText": "Ultra Futures ekran 2"
             }
           ],
           "itemCornerRadius": 12,
           "itemSize": "{180, 390}"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Ozel imlec, dokunma efektleri, FPS/Hz ayarlari, onbellek temizleme.",
+          "useSpacing": true
         }
       ]
     }
